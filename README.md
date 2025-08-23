@@ -1,16 +1,28 @@
-## Hi there 👋
+## 👋 **What's up** , Meu nome é Luane
 
-<!--
-**LuaneBonassoli/LuaneBonassoli** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> 👨‍💻 "Entre códigos, leis e planilhas..."
 
-Here are some ideas to get you started:
+Sou estudante de:
+- 💻 **Análise e Desenvolvimento de Sistemas** 
+- ⚖️ **Direito** 
+- 📊 **Administração** 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 O que estou a procura?
+
+Estou dando meus primeiros passos na área de **tecnologia**, explorando com curiosidade e entusiasmo diferentes áreas como:
+
+- Programação
+- Desenvolvimento de sistemas
+- Lógica computacional
+
+
+Minha missão? Aprender com os erros, crescer com os desafios e desenvolver sistemas para aprimorar o dia a dia de pequenas empresas 💻🧠).
+
+---
+
+## 📬 Contato
+
+- 📧 [luanecastro183@gmail.com]
+- [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/luane-castro-bonassoli-b5643320a/)
